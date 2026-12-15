@@ -17,7 +17,7 @@
   Follow and control the coding agents on your PC from your phone. Claude Code, Codex, Cursor and more keep working on your machine; your phone tells you when one needs you, lets you answer, starts the next task, and opens a terminal when you need one. Open source and end-to-end encrypted.
 </p>
 
-<h3 align="center"><a href="https://github.com/nambean/Pygg-Sync/releases/latest"><ins>Download Pygg Sync</ins></a> &nbsp;·&nbsp; <a href="https://agent.deskhub.cloud"><ins>Website →</ins></a> &nbsp;·&nbsp; <a href="docs/self-hosting.md"><ins>Self-host</ins></a></h3>
+<h3 align="center"><a href="https://github.com/nambean/Pygg-Sync/releases/latest"><ins>Download Pygg Sync</ins></a> &nbsp;·&nbsp; <a href="https://play.google.com/store/apps/details?id=vn.inviv.pyggsync"><ins>Android on Google Play</ins></a> &nbsp;·&nbsp; <a href="https://agent.deskhub.cloud"><ins>Website →</ins></a> &nbsp;·&nbsp; <a href="docs/self-hosting.md"><ins>Self-host</ins></a></h3>
 
 <p align="center">
   <img src="docs/screenshots/tablet-home.webp" alt="Pygg Sync on a tablet: 2 sessions running, nothing needs you" width="820" />
@@ -228,10 +228,10 @@ What each one can do from the phone (sessions, approvals, starting runs, usage) 
 
 ### Mobile App — Android 10+ · iOS / iPadOS
 
-- **Android: [download the APK](https://github.com/nambean/Pygg-Sync/releases/latest)** (`pygg-sync-<version>.apk`) and install it.
+- **Android: [get it on Google Play](https://play.google.com/store/apps/details?id=vn.inviv.pyggsync)**. A direct APK (`pygg-sync-<version>.apk`) is also available from the [latest release](https://github.com/nambean/Pygg-Sync/releases/latest).
 - **iOS and iPadOS: ready.** Build it with Xcode and install it on your iPhone or iPad (a free Apple ID is enough): see [building it yourself](docs/building.md#ios-and-ipados-the-phone-app).
 
-The installer and the APK are not code-signed (Pygg Sync is non-commercial): Windows SmartScreen and Play Protect warn the first time. Click **More info › Run anyway** on Windows and **Install anyway** on Android, and compare the files with `SHA256SUMS.txt` in the release if you want to be sure. Details in the [remote desktop guide](docs/remote-desktop.md#1-install).
+The Windows installer and the direct APK are not code-signed (Pygg Sync is non-commercial): Windows SmartScreen and Play Protect may warn the first time. Click **More info › Run anyway** on Windows and **Install anyway** for the direct APK, and compare the files with `SHA256SUMS.txt` in the release if you want to be sure. Installing Android from Google Play avoids the direct-APK warning. Details in the [remote desktop guide](docs/remote-desktop.md#1-install).
 
 ### Relay
 

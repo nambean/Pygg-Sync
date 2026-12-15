@@ -13,7 +13,7 @@ Setup is done from the command line on the PC (section 2).
 
 ## 1. Install
 
-Pygg Sync is a non-commercial open-source project, so its programs are **not code-signed** (a signing certificate costs money every year). Windows and Android warn about that; here is how to install anyway, and how to check that what you install is what was built.
+Pygg Sync is a non-commercial open-source project, so the Windows installer and direct APK are **not code-signed** (a signing certificate costs money every year). Windows and Android may warn about those direct downloads; the Android app is also available on [Google Play](https://play.google.com/store/apps/details?id=vn.inviv.pyggsync). Here is how to install, and how to check that what you install is what was built.
 
 ### PC
 1. Download `pygg-sync-<version>-x64-setup.exe` from the [releases](https://github.com/nambean/Pygg-Sync/releases/latest).
@@ -23,9 +23,9 @@ Pygg Sync is a non-commercial open-source project, so its programs are **not cod
 The installer puts two extra programs next to the agent: `pygg-sync-desk.exe` (one per remote desktop session) and `pygg-sync-desk-svc.exe` (the unlock service, only installed when you turn unlocking on). The agent is built with their SHA-256 and refuses to start or install any other file.
 
 ### Phone
-1. Download `pygg-sync-<version>.apk` from the same release (the remote desktop build).
-2. Android asks to allow installs from your browser or file manager: allow it for this one install, then you can turn it off again.
-3. **Play Protect** may say the app is from an unknown developer: tap **More details › Install anyway**.
+1. Install [Pygg Sync from Google Play](https://play.google.com/store/apps/details?id=vn.inviv.pyggsync), or download `pygg-sync-<version>.apk` from the same release (the remote desktop build).
+2. For the direct APK, Android asks to allow installs from your browser or file manager: allow it for this one install, then you can turn it off again.
+3. For the direct APK, **Play Protect** may say the app is from an unknown developer: tap **More details › Install anyway**.
 
 An APK signed with a different key cannot update an installed one: if Android says the package conflicts, uninstall the old app first (you then add the phone again on the PC).
 
